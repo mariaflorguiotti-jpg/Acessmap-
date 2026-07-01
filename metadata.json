@@ -1,0 +1,6 @@
+{
+  "name": "AcessiMap",
+  "description": "Uma plataforma colaborativa de mapeamento e validação de acessibilidade urbana.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
